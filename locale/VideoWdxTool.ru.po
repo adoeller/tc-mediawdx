@@ -1,0 +1,905 @@
+# VideoWDX Tool - Russian
+# Language: ru_RU
+
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: ustrings.rsformcaption
+msgid "VideoWDX — Settings & Maintenance"
+msgstr "VideoWDX — Настройки и обслуживание"
+
+#: ustrings.rstaboverview
+msgid "Overview"
+msgstr "Обзор"
+
+#: ustrings.rstabrescan
+msgid "Rescan"
+msgstr "Повторное сканирование"
+
+#: ustrings.rstabsettings
+msgid "Settings"
+msgstr "Настройки"
+
+#: ustrings.rstabdupes
+msgid "Duplicates"
+msgstr "Дубликаты"
+
+#: ustrings.rsbtnrefresh
+msgid "Refresh"
+msgstr "Обновить"
+
+#: ustrings.rsbtncleanup
+msgid "Cleanup (remove orphans)"
+msgstr "Очистка (удалить осиротевшие)"
+
+#: ustrings.rsbtncompact
+msgid "Compact"
+msgstr "Сжать"
+
+#: ustrings.rsbtncleardb
+msgid "Clear database…"
+msgstr "Очистить базу данных…"
+
+#: ustrings.rsbtnadddir
+msgid "Add folder…"
+msgstr "Добавить папку…"
+
+#: ustrings.rsbtnremovedir
+msgid "Remove folder"
+msgstr "Удалить папку"
+
+#: ustrings.rsbtnrescan
+msgid "Re-scan DB entries"
+msgstr ""
+
+#: ustrings.rsbtnscandirs
+msgid "Scan folders"
+msgstr ""
+
+#: ustrings.rsbtnfastscan
+msgid "Add missing from folders"
+msgstr ""
+
+#: ustrings.rsbtnabort
+msgid "Cancel"
+msgstr "Отмена"
+
+#: ustrings.rslblstarting
+msgid "Starting…"
+msgstr "Запуск…"
+
+#: ustrings.rslbllanguage
+msgid "Language:"
+msgstr "Язык:"
+
+#: ustrings.rslangauto
+msgid "Auto (system language)"
+msgstr "Авто (язык системы)"
+
+#: ustrings.rslangenglish
+msgid "English"
+msgstr "Английский"
+
+#: ustrings.rslanggerman
+msgid "German"
+msgstr "Немецкий"
+
+#: ustrings.rssecgeneral
+msgid "General"
+msgstr "Общие"
+
+#: ustrings.rssecsavedfields
+msgid "Saved fields"
+msgstr "Сохранённые поля"
+
+#: ustrings.rssecfieldsgeneral
+msgid "General"
+msgstr "Общие"
+
+#: ustrings.rssecfieldsvideo
+msgid "Video"
+msgstr "Видео"
+
+#: ustrings.rssecfieldsaudio
+msgid "Audio"
+msgstr "Аудио"
+
+#: ustrings.rslblkeystrategy
+msgid "Key strategy:"
+msgstr "Стратегия ключа:"
+
+#: ustrings.rslblbackend
+msgid "Backend:"
+msgstr "Бэкенд:"
+
+#: ustrings.rslblbackendpath
+msgid "Backend path:"
+msgstr "Путь к бэкенду:"
+
+#: ustrings.rslbldbpath
+msgid "Database path:"
+msgstr "Путь к базе данных:"
+
+#: ustrings.rslblparsespeed
+msgid "Parse speed:"
+msgstr "Скорость парсинга:"
+
+#: ustrings.rslblvideoext
+msgid "Video extensions:"
+msgstr "Расширения видео:"
+
+#: ustrings.rslblaudioext
+msgid "Audio extensions:"
+msgstr "Расширения аудио:"
+
+#: ustrings.rslblreadahead
+msgid "Read-ahead laziness (0=off):"
+msgstr "Ленивое упреждающее чтение (0=выкл):"
+
+#: ustrings.rschkdetectdeleted
+msgid "Detect delete/move"
+msgstr "Обнаруживать удаление/перемещение"
+
+#: ustrings.rsbtnsavesettings
+msgid "Save settings"
+msgstr "Сохранить настройки"
+
+#: ustrings.rsbtnopenini
+msgid "Open INI file"
+msgstr "Открыть INI файл"
+
+#: ustrings.rsfieldduration
+msgid "Duration"
+msgstr "Длительность"
+
+#: ustrings.rsfieldvbitrate
+msgid "Video bitrate"
+msgstr "Битрейт видео"
+
+#: ustrings.rsfieldabitrate
+msgid "Audio bitrate"
+msgstr "Битрейт аудио"
+
+#: ustrings.rsfieldwidth
+msgid "Width (px)"
+msgstr "Ширина (px)"
+
+#: ustrings.rsfieldheight
+msgid "Height (px)"
+msgstr "Высота (px)"
+
+#: ustrings.rsfieldcontainer
+msgid "Container"
+msgstr "Контейнер"
+
+#: ustrings.rsfieldvideocodec
+msgid "Video codec"
+msgstr "Видеокодек"
+
+#: ustrings.rsfieldaudiocodec
+msgid "Audio codec"
+msgstr "Аудиокодек"
+
+#: ustrings.rsfielddar
+msgid "Aspect ratio"
+msgstr "Соотношение сторон"
+
+#: ustrings.rsfieldoverallbitrate
+msgid "Overall bitrate"
+msgstr "Общий битрейт"
+
+#: ustrings.rsfieldalbum
+msgid "Album"
+msgstr "Альбом"
+
+#: ustrings.rsfieldtitle
+msgid "Title"
+msgstr "Название"
+
+#: ustrings.rsfieldperformer
+msgid "Performer"
+msgstr "Исполнитель"
+
+#: ustrings.rsfieldartist
+msgid "Artist"
+msgstr "Артист"
+
+#: ustrings.rsfieldtracknumber
+msgid "Track number"
+msgstr "Номер трека"
+
+#: ustrings.rsfieldvideofps
+msgid "Frame rate (fps)"
+msgstr "Частота кадров (fps)"
+
+#: ustrings.rsfieldvideoframecount
+msgid "Frame count"
+msgstr "Количество кадров"
+
+#: ustrings.rsfieldaudiostreamcount
+msgid "Audio streams"
+msgstr "Аудиопотоки"
+
+#: ustrings.rsfieldaudioformat
+msgid "Audio format"
+msgstr "Аудиоформат"
+
+#: ustrings.rsfieldaudiobrmode
+msgid "Bitrate mode"
+msgstr "Режим битрейта"
+
+#: ustrings.rsfieldaudiosamplingrate
+msgid "Sample rate (Hz)"
+msgstr "Частота дискретизации (Гц)"
+
+#: ustrings.rsfieldaudiochannels
+msgid "Channels"
+msgstr "Каналы"
+
+#: ustrings.rsfieldaudiofmtendianness
+msgid "Byte order"
+msgstr "Порядок байтов"
+
+#: ustrings.rsfieldaudiofmtsign
+msgid "Sign type"
+msgstr "Тип знака"
+
+#: ustrings.rsfieldvideorotation
+msgid "Rotation (°)"
+msgstr "Поворот (°)"
+
+#: ustrings.rsfieldaudiolangcode
+msgid "Language code"
+msgstr "Код языка"
+
+#: ustrings.rsfieldrecordeddate
+msgid "Recorded date"
+msgstr "Дата записи"
+
+#: ustrings.rsfieldallvideostr
+msgid "All video as string"
+msgstr "Всё видео как строка"
+
+#: ustrings.rsfieldallaudiostr
+msgid "All audio as string"
+msgstr "Всё аудио как строка"
+
+#: ustrings.rsbtnsearchdupes
+msgid "Find duplicates"
+msgstr "Найти дубликаты"
+
+#: ustrings.rslbldupesfilter
+msgid "Filter:"
+msgstr "Фильтр:"
+
+#: ustrings.rslbldupeshint
+msgid "Finds files with identical hash (requires hash key strategy)."
+msgstr "Находит файлы с одинаковым хешем (требуется стратегия хеш-ключа)."
+
+#: ustrings.rscolpath
+msgid "Path"
+msgstr "Путь"
+
+#: ustrings.rscolfiledate
+msgid "File date"
+msgstr "Дата файла"
+
+#: ustrings.rscolsize
+msgid "Size"
+msgstr "Размер"
+
+#: ustrings.rscolduration
+msgid "Duration"
+msgstr "Длительность"
+
+#: ustrings.rscolformat
+msgid "Format"
+msgstr "Формат"
+
+#: ustrings.rsbtnselectnewer
+msgid "Select newer"
+msgstr "Выбрать новее"
+
+#: ustrings.rsbtnunselectall
+msgid "Unselect all"
+msgstr "Снять выделение"
+
+#: ustrings.rsbtndeleteselected
+msgid "Delete selected"
+msgstr "Удалить выбранное"
+
+#: ustrings.rsdupegroup
+msgid "Group %d"
+msgstr "Группа %d"
+
+#: ustrings.rsmenuopenfolder
+msgid "Open containing folder"
+msgstr "Открыть папку с файлом"
+
+#: ustrings.rsmenudeletefile
+msgid "Delete file…"
+msgstr "Удалить файл…"
+
+#: ustrings.rsmenurescanfolder
+msgid "Rescan this folder only"
+msgstr "Пересканировать только эту папку"
+
+#: ustrings.rsmenubuildfpfolder
+msgid "Build fingerprints for this folder only"
+msgstr "Создать отпечатки только для этой папки"
+
+#: ustrings.rsdbnotavailable
+msgid "Database not available."
+msgstr "База данных недоступна."
+
+#: ustrings.rsstatsheader
+msgid "=== VideoWDX Cache Statistics ==="
+msgstr "=== Статистика кэша VideoWDX ==="
+
+#: ustrings.rsstatstotalentries
+msgid "Total entries:   %d"
+msgstr ""
+
+#: ustrings.rsstatsdbsize
+msgid "DB size:          %s"
+msgstr ""
+
+#: ustrings.rsstatsoldestscan
+msgid "Oldest scan:     %s"
+msgstr ""
+
+#: ustrings.rsstatsnewestscan
+msgid "Newest scan:     %s"
+msgstr ""
+
+#: ustrings.rsstatshashdupes
+msgid "Hash duplicates:    %d"
+msgstr ""
+
+#: ustrings.rsstatscontainers
+msgid "--- Containers (Top 15) ---"
+msgstr "--- Контейнеры (Топ 15) ---"
+
+#: ustrings.rsstatsvideocodecs
+msgid "--- Video codecs (Top 15) ---"
+msgstr "--- Видеокодеки (Топ 15) ---"
+
+#: ustrings.rsstatsaudiolangs
+msgid "--- Audio languages (Top 15) ---"
+msgstr "--- Языки аудио (Топ 15) ---"
+
+#: ustrings.rsstatsaudiolongest
+msgid "--- Longest audio files (Top 10) ---"
+msgstr ""
+
+#: ustrings.rsstatstoplongest
+msgid "--- Longest files (Top 10) ---"
+msgstr "--- Самые длинные файлы (Топ 10) ---"
+
+#: ustrings.rsstatstopshortest
+msgid "--- Shortest files (Top 10) ---"
+msgstr "--- Самые короткие файлы (Топ 10) ---"
+
+#: ustrings.rsstatstoplargest
+msgid "--- Largest files (Top 10) ---"
+msgstr "--- Самые большие файлы (Топ 10) ---"
+
+#: ustrings.rsstatusrefreshed
+msgid "Statistics updated."
+msgstr "Статистика обновлена."
+
+#: ustrings.rsstatuscleaning
+msgid "Running cleanup…"
+msgstr "Выполняется очистка…"
+
+#: ustrings.rsstatuscleaned
+msgid "Cleanup: %d orphaned entries deleted."
+msgstr "Очистка: %d осиротевших записей удалено."
+
+#: ustrings.rsstatuscompacting
+msgid "Compacting database…"
+msgstr "Сжатие базы данных…"
+
+#: ustrings.rsstatuscompacted
+msgid "Database compacted."
+msgstr "База данных сжата."
+
+#: ustrings.rsstatuscleared
+msgid "Database cleared."
+msgstr "База данных очищена."
+
+#: ustrings.rsstatussaved
+msgid "Saved — changes take effect after TC restart."
+msgstr "Сохранено — изменения вступят в силу после перезапуска TC."
+
+#: ustrings.rsstatusabort
+msgid "Abort requested…"
+msgstr "Запрос на прерывание…"
+
+#: ustrings.rsstatusrescandone
+msgid "Rescan complete: %d files processed."
+msgstr "Повторное сканирование завершено: обработано %d файлов."
+
+#: ustrings.rsstatusdiradded
+msgid "Directory added: "
+msgstr "Каталог добавлен: "
+
+#: ustrings.rsstatusdeleted
+msgid "%d file(s) deleted."
+msgstr "%d файл(ов) удалено."
+
+#: ustrings.rsstatusdeletederr
+msgid "%d deleted, %d errors (file in use?)."
+msgstr "%d удалено, %d ошибок (файл используется?)."
+
+#: ustrings.rsstatusprogress
+msgid "%d / %d processed"
+msgstr "%d / %d обработано"
+
+#: ustrings.rsdlgcleanupconfirm
+msgid "All entries whose file no longer exists will be deleted.\nThis may take a while for large databases. Continue?"
+msgstr ""
+
+#: ustrings.rsdlgcleanupresult
+msgid "%d orphaned entries deleted."
+msgstr "%d осиротевших записей удалено."
+
+#: ustrings.rsdlgclearconfirm
+msgid "WARNING: All cache entries will be deleted!\nTotal Commander should be closed.\nReally continue?"
+msgstr ""
+
+#: ustrings.rsdlgclearsuccess
+msgid "Database successfully cleared."
+msgstr "База данных успешно очищена."
+
+#: ustrings.rsdlgdeleteconfirm
+msgid "Permanently delete %d file(s)?"
+msgstr "Безвозвратно удалить %d файл(ов)?"
+
+#: ustrings.rsdlgnofiles
+msgid "No files selected."
+msgstr "Файлы не выбраны."
+
+#: ustrings.rsdlgnodupes
+msgid "No duplicates found."
+msgstr "Дубликаты не найдены."
+
+#: ustrings.rsdlgdupesfound
+msgid "%d duplicate group(s), %d files — redundant: %s"
+msgstr "%d группа(ы) дубликатов, %d файлов — избыточные: %s"
+
+#: ustrings.rsdlgsavesuccess
+msgid "Settings saved.\nPlugin changes (fields, backend, strategy) take effect\nafter restarting Total Commander.\nLanguage changes take effect after restarting this tool."
+msgstr ""
+
+#: ustrings.rsdlgnoini
+msgid "No VideoWDX.ini found.\nCreate new INI at:\n%s?"
+msgstr ""
+
+#: ustrings.rsdlgselectbackend
+msgid "Select MediaInfo.dll / ffprobe.exe"
+msgstr "Выбрать MediaInfo.dll / ffprobe.exe"
+
+#: ustrings.rsdlgfilterbackend
+msgid "DLL/EXE|*.dll;*.exe|All files|*.*"
+msgstr "DLL/EXE|*.dll;*.exe|Все файлы|*.*"
+
+#: ustrings.rsdlgselectdb
+msgid "Select database path"
+msgstr "Выбрать путь к базе данных"
+
+#: ustrings.rsdlgfilterdb
+msgid "SQLite Database|*.db|All files|*.*"
+msgstr "База данных SQLite|*.db|Все файлы|*.*"
+
+#: ustrings.rsdlgselectdir
+msgid "Select video directory"
+msgstr "Выбрать видеокаталог"
+
+#: ustrings.rsunknown
+msgid "unknown"
+msgstr "неизвестно"
+
+#: ustrings.rsagosec
+msgid "%d sec. ago"
+msgstr "%d сек. назад"
+
+#: ustrings.rsagomin
+msgid "%d min. ago"
+msgstr "%d мин. назад"
+
+#: ustrings.rsagohrs
+msgid "%d hrs. ago"
+msgstr "%d ч. назад"
+
+#: ustrings.rsagodays
+msgid "%d days ago"
+msgstr "%d дн. назад"
+
+#: ustrings.rstabsimilars
+msgid "Similars"
+msgstr ""
+
+#: ustrings.rssecfieldsimage
+msgid "Image"
+msgstr ""
+
+#: ustrings.rslblimageext
+msgid "Image extensions:"
+msgstr ""
+
+#: ustrings.rschksimenabled
+msgid "Enable similarity search (Similars tab)"
+msgstr ""
+
+#: ustrings.rsfieldaudioresolution
+msgid "Bits per sample"
+msgstr ""
+
+#: ustrings.rsfieldimgwidth
+msgid "Width"
+msgstr ""
+
+#: ustrings.rsfieldimgheight
+msgid "Height"
+msgstr ""
+
+#: ustrings.rsfieldimgpixels
+msgid "Pixel count"
+msgstr ""
+
+#: ustrings.rsfieldimgorientation
+msgid "Orientation"
+msgstr ""
+
+#: ustrings.rsfieldimgbpp
+msgid "Bits per pixel"
+msgstr ""
+
+#: ustrings.rsfieldimgratio
+msgid "Aspect ratio"
+msgstr ""
+
+#: ustrings.rsfieldimgdpi
+msgid "DPI"
+msgstr ""
+
+#: ustrings.rsfieldimgparameters
+msgid "Parameters"
+msgstr "Параметры"
+
+#: ustrings.rssecfieldsphoto
+msgid "Photo"
+msgstr "Фото"
+
+#: ustrings.rsfieldphotoshutterspeed
+msgid "Shutter speed"
+msgstr "Выдержка"
+
+#: ustrings.rsfieldphotofnumber
+msgid "F-number"
+msgstr "Диафрагма (f/)"
+
+#: ustrings.rsfieldphotofocallength35mm
+msgid "Focal length (35mm equiv.)"
+msgstr "Фокусное расстояние (экв. 35мм)"
+
+#: ustrings.rsfieldphotoiso
+msgid "ISO sensitivity"
+msgstr "Светочувствительность ISO"
+
+#: ustrings.rsfieldphotoflash
+msgid "Flash"
+msgstr "Вспышка"
+
+#: ustrings.rsfieldphotodatetimeorig
+msgid "Date/time original"
+msgstr "Дата/время съёмки"
+
+#: ustrings.rsfieldphotocamera
+msgid "Camera"
+msgstr "Камера"
+
+#: ustrings.rsfieldphotogps
+msgid "GPS location"
+msgstr "GPS-координаты"
+
+#: ustrings.rsfieldphotohasthumbnail
+msgid "Has thumbnail"
+msgstr "Есть миниатюра"
+
+#: ustrings.rsfieldphotomanufacturer
+msgid "Writing hardware"
+msgstr "Устройство записи"
+
+#: ustrings.rsbtnbuildfingerprints
+msgid "Build fingerprints"
+msgstr ""
+
+#: ustrings.rsbtnfindsimilars
+msgid "Find similars"
+msgstr ""
+
+#: ustrings.rsbtncompactsimdb
+msgid "Compact sim.db"
+msgstr ""
+
+#: ustrings.rslblsimilarshint
+msgid "Finds visually similar files using perceptual hash + SSIM."
+msgstr ""
+
+#: ustrings.rslblsimdbinfo
+msgid "similar.db: %d files with fingerprints"
+msgstr ""
+
+#: ustrings.rsdlgnosimilars
+msgid "No similar files found."
+msgstr ""
+
+#: ustrings.rsdlgsimilarsfound
+msgid "%d similar pair(s) found."
+msgstr ""
+
+#: ustrings.rssimilargroup
+msgid "Pair %d — Score: %.1f%%"
+msgstr ""
+
+#: ustrings.rsstatusfpdone
+msgid "Fingerprints built: %d files processed."
+msgstr ""
+
+#: ustrings.rsstatusfpprogress
+msgid "Fingerprints: %d / %d"
+msgstr ""
+
+#: ustrings.rsstatussimsearching
+msgid "Comparing fingerprints…"
+msgstr ""
+
+#: ustrings.rsstatussimdone
+msgid "Similarity search done: %d pair(s) found."
+msgstr ""
+
+#: ustrings.rsstatussimdbcompacted
+msgid "similar.db compacted."
+msgstr ""
+
+#: ustrings.rslblthumbmode
+msgid "Thumb mode:"
+msgstr ""
+
+#: ustrings.rslblthreshold
+msgid "Threshold (bits):"
+msgstr ""
+
+#: ustrings.rslblssimthreshold
+msgid "SSIM threshold:"
+msgstr ""
+
+#: ustrings.rslblssimmode
+msgid "Mode:"
+msgstr ""
+
+#: ustrings.rsssimmodephash
+msgid "pHash only"
+msgstr ""
+
+#: ustrings.rsssimmodessim
+msgid "SSIM only"
+msgstr ""
+
+#: ustrings.rsssimmodeboth
+msgid "both"
+msgstr ""
+
+#: ustrings.rslblgraysize
+msgid "Gray size:"
+msgstr ""
+
+#: ustrings.rschkforcerebuild
+msgid "Force rebuild"
+msgstr ""
+
+#: ustrings.rsstatsvideocount
+msgid "Video files:        %d"
+msgstr ""
+
+#: ustrings.rsstatsaudiocount
+msgid "Audio files:        %d"
+msgstr ""
+
+#: ustrings.rsstatsimagecount
+msgid "Image files:        %d"
+msgstr ""
+
+#: ustrings.rsstatsaudiocodecs
+msgid "--- Audio codecs (Top 15) ---"
+msgstr ""
+
+#: ustrings.rsstatsimgorient
+msgid "--- Orientations ---"
+msgstr ""
+
+#: ustrings.rsstatsimgbpp
+msgid "--- Bits per channel ---"
+msgstr ""
+
+#: ustrings.rsstatsimgformats
+msgid "--- Formats (Top 15) ---"
+msgstr ""
+
+#: ustrings.rsstatsimglargest
+msgid "--- Largest images (Top 10) ---"
+msgstr ""
+
+#: ustrings.rslblsimmedia
+msgid "Media:"
+msgstr ""
+
+#: ustrings.rssimmediavideo
+msgid "video only"
+msgstr ""
+
+#: ustrings.rssimmediaimage
+msgid "image only"
+msgstr ""
+
+#: ustrings.rssimmediaboth
+msgid "video + image"
+msgstr ""
+
+#: ustrings.rscolwidth
+msgid "Width"
+msgstr ""
+
+#: ustrings.rscolheight
+msgid "Height"
+msgstr ""
+
+#: ustrings.rscolbitrate
+msgid "Bitrate"
+msgstr ""
+
+#: ustrings.rscolscore
+msgid "Score"
+msgstr ""
+
+#: ustrings.rslblffmpegpath
+msgid "ffmpeg path:"
+msgstr "Путь к ffmpeg:"
+
+#: ustrings.rshintffmpegpath
+msgid "Empty: ffmpeg.exe next to backend"
+msgstr "Пусто: ffmpeg.exe рядом с бэкендом"
+
+#: ustrings.rsdlgselectffmpeg
+msgid "Select ffmpeg.exe"
+msgstr "Выбрать ffmpeg.exe"
+
+#: ustrings.rsdlgfilterffmpeg
+msgid "Executable|*.exe|All files|*.*"
+msgstr "Исполняемые файлы|*.exe|Все файлы|*.*"
+
+#: ustrings.rstagstab
+msgid "Metadata columns"
+msgstr ""
+
+#: ustrings.rstagsintro
+msgid "Read a sample file to discover available metadata fields. Double-click a field to insert its placeholder into the format."
+msgstr ""
+
+#: ustrings.rstagsreadfile
+msgid "Read fields from file..."
+msgstr ""
+
+#: ustrings.rstagsname
+msgid "Field"
+msgstr ""
+
+#: ustrings.rstagsvalue
+msgid "Value"
+msgstr ""
+
+#: ustrings.rstagscolumn
+msgid "Column name"
+msgstr ""
+
+#: ustrings.rstagspreview
+msgid "Preview"
+msgstr ""
+
+#: ustrings.rstagsnew
+msgid "New column"
+msgstr ""
+
+#: ustrings.rstagsapply
+msgid "Add / apply column"
+msgstr ""
+
+#: ustrings.rstagsdelete
+msgid "Remove column"
+msgstr ""
+
+#: ustrings.rstagsall
+msgid "Offer AllCustomTags in Total Commander"
+msgstr ""
+
+#: ustrings.rstagsfilter
+msgid "AllCustomTags filter"
+msgstr ""
+
+#: ustrings.rstagshelp
+msgid "Restart Total Commander to reload saved columns. Missing tags become empty text; {{ and }} produce literal braces. Filter: * or TTS_*."
+msgstr ""
+
+#: ustrings.rstagsinvalid
+msgid "Invalid name or format. Use unique names up to 63 characters, no reserved field names or [ ] . | =. Maximum: 32 columns. Formats need matching {TAG} placeholders."
+msgstr ""
+
+#: ustrings.rstagsinvalidformat
+msgid "Invalid {TAG} format"
+msgstr ""
+
+#: ustrings.rstagsreadfailed
+msgid "Could not read metadata (invalid file, backend error or timeout)."
+msgstr ""
+
+#: ustrings.rsmetadataall
+msgid "Offer AllMetadata in Total Commander"
+msgstr ""
+
+#: ustrings.rsmetadatafilter
+msgid "AllMetadata filter"
+msgstr ""
+
+#: ustrings.rstagsduplicatename
+msgid "A column named \"%s\" already exists. Select it to edit it, or choose a different name for the new column."
+msgstr ""
+
+#: ustrings.rstagsunsupported
+msgid "Unsupported file type. Select an image, audio or video file."
+msgstr ""
+
+#: ustrings.rstagsreading
+msgid "Reading metadata... You can cancel."
+msgstr ""
+
+#: ustrings.rsbtnpanelscan
+msgid "Scan current panel"
+msgstr ""
+
+#: ustrings.rspanelnopath
+msgid "No panel path was supplied. Start the tool from Total Commander with /path \"%P\"."
+msgstr ""
+
+#: ustrings.rsdberrortitle
+msgid "VideoWDX database error"
+msgstr ""
+
+#: ustrings.rsdberrordetails
+msgid "%s\r\nDatabase: %s\r\nSQLite code: %d\r\n%s\r\n\r\nMetadata may be displayed without being saved. Check the path and write permissions."
+msgstr ""
+
+#: ustrings.rsdbbusypath
+msgid "Cancel active jobs before changing the database path."
+msgstr ""
+
+#: ustrings.rsinimissingplugin
+msgid "No VideoWDX plugin was found beside the tool in %s. Place the tool beside the plugin or start it with /plugin \"path to plugin.wdx64\"."
+msgstr "No VideoWDX plugin was found beside the tool in %s. Place the tool beside the plugin or start it with /plugin \"path to plugin.wdx64\"."
+
+#: ustrings.rsiniambiguousplugin
+msgid "Several differently named VideoWDX plugins were found in %s. Start the tool with /plugin \"path to plugin.wdx64\" to select the matching INI."
+msgstr "Several differently named VideoWDX plugins were found in %s. Start the tool with /plugin \"path to plugin.wdx64\" to select the matching INI."
+
+#: ustrings.rsiniinvalidplugin
+msgid "Not a readable VideoWDX plugin: %s"
+msgstr "Not a readable VideoWDX plugin: %s"
+
+#: ustrings.rsinipluginargument
+msgid "Specify /plugin \"path to plugin.wdx64\" exactly once with a nonempty file path."
+msgstr "Specify /plugin \"path to plugin.wdx64\" exactly once with a nonempty file path."

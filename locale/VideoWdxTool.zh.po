@@ -1,0 +1,927 @@
+# VideoWDX Tool - Simplified Chinese (zh)
+msgid ""
+msgstr ""
+"Language: zh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ustrings.rsinimissingplugin
+msgid "No VideoWDX plugin was found beside the tool in %s. Place the tool beside the plugin or start it with /plugin \"path to plugin.wdx64\"."
+msgstr "在 %s 中找不到 VideoWDX 插件。请将工具放在插件旁边，或使用 /plugin \"插件路径.wdx64\" 启动。"
+
+#: ustrings.rsiniambiguousplugin
+msgid "Several differently named VideoWDX plugins were found in %s. Start the tool with /plugin \"path to plugin.wdx64\" to select the matching INI."
+msgstr "在 %s 中找到多个不同名称的 VideoWDX 插件。请使用 /plugin \"插件路径.wdx64\" 指定对应的配置文件。"
+
+#: ustrings.rsiniinvalidplugin
+msgid "Not a readable VideoWDX plugin: %s"
+msgstr "无法读取 VideoWDX 插件：%s"
+
+#: ustrings.rsinipluginargument
+msgid "Specify /plugin \"path to plugin.wdx64\" exactly once with a nonempty file path."
+msgstr "请仅指定一次 /plugin \"插件路径.wdx64\"，并填写有效路径。"
+
+#: ustrings.rsdberrortitle
+msgid "VideoWDX database error"
+msgstr "VideoWDX 数据库错误"
+
+#: ustrings.rsdberrordetails
+msgid "%s\r\nDatabase: %s\r\nSQLite code: %d\r\n%s\r\n\r\nMetadata may be displayed without being saved. Check the path and write permissions."
+msgstr "%s\r\n数据库：%s\r\nSQLite 代码：%d\r\n%s\r\n\r\n元数据仍可能显示，但不会保存。请检查路径和写入权限。"
+
+#: ustrings.rsdbunknownenvironment
+msgid "The environment variable %%%s%% used in DbPath is not defined. Start the tool from the environment that defines it or use another path."
+msgstr "DbPath 使用的环境变量 %%%s%% 未定义。请从定义了该变量的环境启动工具，或使用其他路径。"
+
+#: ustrings.rsdbbusypath
+msgid "Cancel active jobs before changing the database path."
+msgstr "请先取消正在运行的任务，再更改数据库路径。"
+
+#: ustrings.rstagstab
+msgid "Metadata columns"
+msgstr "元数据列"
+
+#: ustrings.rsmetadataall
+msgid "Offer AllMetadata in Total Commander"
+msgstr "在 Total Commander 中提供 AllMetadata"
+
+#: ustrings.rsmetadatafilter
+msgid "AllMetadata filter"
+msgstr "AllMetadata 筛选器"
+
+#: ustrings.rstagsintro
+msgid "Read a sample file to discover available metadata fields. Double-click a field to insert its placeholder into the format."
+msgstr "读取示例文件以查找可用的元数据字段。双击字段即可将占位符插入格式。"
+
+#: ustrings.rstagsreadfile
+msgid "Read fields from file..."
+msgstr "从文件读取字段…"
+
+#: ustrings.rstagsname
+msgid "Field"
+msgstr "字段"
+
+#: ustrings.rstagsvalue
+msgid "Value"
+msgstr "值"
+
+#: ustrings.rstagscolumn
+msgid "Column name"
+msgstr "列名"
+
+#: ustrings.rstagsformat
+msgid "Format"
+msgstr "格式"
+
+#: ustrings.rstagspreview
+msgid "Preview"
+msgstr "预览"
+
+#: ustrings.rstagsnew
+msgid "New column"
+msgstr "新建列"
+
+#: ustrings.rstagsapply
+msgid "Add / apply column"
+msgstr "添加或应用列"
+
+#: ustrings.rstagsdelete
+msgid "Remove column"
+msgstr "移除列"
+
+#: ustrings.rstagsall
+msgid "Offer AllCustomTags in Total Commander"
+msgstr "在 Total Commander 中提供 AllCustomTags"
+
+#: ustrings.rstagsfilter
+msgid "AllCustomTags filter"
+msgstr "AllCustomTags 筛选器"
+
+#: ustrings.rstagshelp
+msgid "Restart Total Commander to reload saved columns. Missing tags become empty text; {{ and }} produce literal braces. Filter: * or TTS_*."
+msgstr "重启 Total Commander 后加载已保存的列。缺失的标签显示为空。{{ 和 }} 表示花括号本身。筛选示例：* 或 TTS_*。"
+
+#: ustrings.rstagsinvalid
+msgid "Invalid name or format. Use unique names up to 63 characters, no reserved field names or [ ] . | =. Maximum: 32 columns. Formats need matching {TAG} placeholders."
+msgstr "名称或格式无效。名称须唯一，最多 63 个字符，不可使用保留字段名或 [ ] . | =。最多 32 列。格式中的 {TAG} 占位符须成对闭合。"
+
+#: ustrings.rstagsduplicatename
+msgid "A column named \"%s\" already exists. Select it to edit it, or choose a different name for the new column."
+msgstr "列名“%s”已存在。请选择该列进行编辑，或为新列使用其他名称。"
+
+#: ustrings.rstagsinvalidformat
+msgid "Invalid {TAG} format"
+msgstr "{TAG} 格式无效"
+
+#: ustrings.rstagsreadfailed
+msgid "Could not read metadata (invalid file, backend error or timeout)."
+msgstr "无法读取元数据（文件无效、后端错误或超时）。"
+
+#: ustrings.rstagsunsupported
+msgid "Unsupported file type. Select an image, audio or video file."
+msgstr "不支持此文件类型。请选择图像、音频或视频文件。"
+
+#: ustrings.rstagsreading
+msgid "Reading metadata... You can cancel."
+msgstr "正在读取元数据，可以取消。"
+
+#: ustrings.rsformcaption
+msgid "VideoWDX — Settings & Maintenance"
+msgstr "VideoWDX — 设置与维护"
+
+#: ustrings.rstaboverview
+msgid "Overview"
+msgstr "概览"
+
+#: ustrings.rstabrescan
+msgid "Rescan"
+msgstr "重新扫描"
+
+#: ustrings.rstabsettings
+msgid "Settings"
+msgstr "设置"
+
+#: ustrings.rstabdupes
+msgid "Duplicates"
+msgstr "重复文件"
+
+#: ustrings.rstabsimilars
+msgid "Similars"
+msgstr "相似文件"
+
+#: ustrings.rsbtnrefresh
+msgid "Refresh"
+msgstr "刷新"
+
+#: ustrings.rsbtncleanup
+msgid "Cleanup (remove orphans)"
+msgstr "清理失效记录"
+
+#: ustrings.rsbtncompact
+msgid "Compact"
+msgstr "压缩数据库"
+
+#: ustrings.rsbtncleardb
+msgid "Clear database…"
+msgstr "清空数据库…"
+
+#: ustrings.rsbtnadddir
+msgid "Add folder…"
+msgstr "添加文件夹…"
+
+#: ustrings.rsbtnremovedir
+msgid "Remove folder"
+msgstr "移除文件夹"
+
+#: ustrings.rsbtnrescan
+msgid "Re-scan DB entries"
+msgstr "重新扫描缓存条目"
+
+#: ustrings.rsbtnscandirs
+msgid "Scan folders"
+msgstr "扫描文件夹"
+
+#: ustrings.rsbtnfastscan
+msgid "Add missing from folders"
+msgstr "添加未缓存的文件"
+
+#: ustrings.rsbtnpanelscan
+msgid "Scan current panel"
+msgstr "扫描当前面板"
+
+#: ustrings.rspanelnopath
+msgid "No panel path was supplied. Start the tool from Total Commander with /path \"%P\"."
+msgstr "未提供面板路径。请在 Total Commander 中使用 /path \"%P\" 启动工具。"
+
+#: ustrings.rsbtnabort
+msgid "Cancel"
+msgstr "取消"
+
+#: ustrings.rslblstarting
+msgid "Starting…"
+msgstr "正在启动…"
+
+#: ustrings.rssecgeneral
+msgid "General"
+msgstr "常规"
+
+#: ustrings.rssecsavedfields
+msgid "Saved fields"
+msgstr "缓存字段"
+
+#: ustrings.rssecfieldsgeneral
+msgid "General"
+msgstr "常规"
+
+#: ustrings.rssecfieldsvideo
+msgid "Video"
+msgstr "视频"
+
+#: ustrings.rssecfieldsaudio
+msgid "Audio"
+msgstr "音频"
+
+#: ustrings.rssecfieldsimage
+msgid "Image"
+msgstr "图像"
+
+#: ustrings.rssecfieldsphoto
+msgid "Photo"
+msgstr "照片"
+
+#: ustrings.rslbllanguage
+msgid "Language:"
+msgstr "语言："
+
+#: ustrings.rslangauto
+msgid "Auto (system language)"
+msgstr "自动（系统语言）"
+
+#: ustrings.rslangenglish
+msgid "English"
+msgstr "英语"
+
+#: ustrings.rslanggerman
+msgid "German"
+msgstr "德语"
+
+#: ustrings.rslblkeystrategy
+msgid "Key strategy:"
+msgstr "键策略："
+
+#: ustrings.rslblbackend
+msgid "Backend:"
+msgstr "后端："
+
+#: ustrings.rslblbackendpath
+msgid "Backend path (32-bit):"
+msgstr "后端路径（32 位）："
+
+#: ustrings.rslblbackendpath64
+msgid "Backend path (64-bit):"
+msgstr "后端路径（64 位）："
+
+#: ustrings.rshintbackendpath64
+msgid "Empty: use 32-bit/default path"
+msgstr "留空：使用 32 位路径或默认值"
+
+#: ustrings.rsbackendmissingplugin
+msgid "VideoWDX: Backend not found:\r\n%s\r\n\r\nCheck the backend path in %s."
+msgstr "VideoWDX：找不到后端：\r\n%s\r\n\r\n请检查 %s 中的后端路径。"
+
+#: ustrings.rsbackendmissing
+msgid "VideoWDX: Backend not found:\r\n%s\r\n\r\nCheck the backend path in Settings."
+msgstr "VideoWDX：找不到后端：\r\n%s\r\n\r\n请在设置中检查后端路径。"
+
+#: ustrings.rslblffmpegpath
+msgid "ffmpeg path:"
+msgstr "ffmpeg 路径："
+
+#: ustrings.rshintffmpegpath
+msgid "Empty: ffmpeg.exe next to backend"
+msgstr "留空：使用后端旁的 ffmpeg.exe"
+
+#: ustrings.rslbldbpath
+msgid "Database path:"
+msgstr "数据库路径："
+
+#: ustrings.rslblparsespeed
+msgid "Parse speed:"
+msgstr "解析速度："
+
+#: ustrings.rslblvideoext
+msgid "Video extensions:"
+msgstr "视频扩展名："
+
+#: ustrings.rslblaudioext
+msgid "Audio extensions:"
+msgstr "音频扩展名："
+
+#: ustrings.rslblimageext
+msgid "Image extensions:"
+msgstr "图像扩展名："
+
+#: ustrings.rslblreadahead
+msgid "Read-ahead laziness (0=off):"
+msgstr "预读延迟（0＝关闭）："
+
+#: ustrings.rschkdetectdeleted
+msgid "Detect delete/move"
+msgstr "检测删除和移动"
+
+#: ustrings.rsbtnsavesettings
+msgid "Save settings"
+msgstr "保存设置"
+
+#: ustrings.rsbtnopenini
+msgid "Open INI file"
+msgstr "打开 INI 文件"
+
+#: ustrings.rsfieldduration
+msgid "Duration"
+msgstr "时长"
+
+#: ustrings.rsfieldvbitrate
+msgid "Video bitrate"
+msgstr "视频比特率"
+
+#: ustrings.rsfieldabitrate
+msgid "Audio bitrate"
+msgstr "音频比特率"
+
+#: ustrings.rsfieldwidth
+msgid "Width (px)"
+msgstr "宽度（像素）"
+
+#: ustrings.rsfieldheight
+msgid "Height (px)"
+msgstr "高度（像素）"
+
+#: ustrings.rsfieldcontainer
+msgid "Container"
+msgstr "容器"
+
+#: ustrings.rsfieldvideocodec
+msgid "Video codec"
+msgstr "视频编码"
+
+#: ustrings.rsfieldaudiocodec
+msgid "Audio codec"
+msgstr "音频编码"
+
+#: ustrings.rsfielddar
+msgid "Aspect ratio"
+msgstr "宽高比"
+
+#: ustrings.rsfieldoverallbitrate
+msgid "Overall bitrate"
+msgstr "总比特率"
+
+#: ustrings.rsfieldalbum
+msgid "Album"
+msgstr "专辑"
+
+#: ustrings.rsfieldtitle
+msgid "Title"
+msgstr "标题"
+
+#: ustrings.rsfieldperformer
+msgid "Performer"
+msgstr "表演者"
+
+#: ustrings.rsfieldartist
+msgid "Artist"
+msgstr "艺术家"
+
+#: ustrings.rsfieldtracknumber
+msgid "Track number"
+msgstr "曲目编号"
+
+#: ustrings.rsfieldvideofps
+msgid "Frame rate (fps)"
+msgstr "帧率（fps）"
+
+#: ustrings.rsfieldvideoframecount
+msgid "Frame count"
+msgstr "总帧数"
+
+#: ustrings.rsfieldaudiostreamcount
+msgid "Audio streams"
+msgstr "音频流数量"
+
+#: ustrings.rsfieldaudioformat
+msgid "Audio format"
+msgstr "音频格式"
+
+#: ustrings.rsfieldaudiobrmode
+msgid "Bitrate mode"
+msgstr "比特率模式"
+
+#: ustrings.rsfieldaudiosamplingrate
+msgid "Sample rate (Hz)"
+msgstr "采样率（Hz）"
+
+#: ustrings.rsfieldaudiochannels
+msgid "Channels"
+msgstr "声道数"
+
+#: ustrings.rsfieldaudiofmtendianness
+msgid "Byte order"
+msgstr "字节序"
+
+#: ustrings.rsfieldaudiofmtsign
+msgid "Sign type"
+msgstr "符号类型"
+
+#: ustrings.rsfieldvideorotation
+msgid "Rotation (°)"
+msgstr "旋转角度（°）"
+
+#: ustrings.rsfieldaudiolangcode
+msgid "Language code"
+msgstr "语言代码"
+
+#: ustrings.rsfieldaudioresolution
+msgid "Bits per sample"
+msgstr "采样位深"
+
+#: ustrings.rsfieldrecordeddate
+msgid "Recorded date"
+msgstr "录制日期"
+
+#: ustrings.rsfieldallvideostr
+msgid "All video as string"
+msgstr "视频信息汇总"
+
+#: ustrings.rsfieldallaudiostr
+msgid "All audio as string"
+msgstr "音频信息汇总"
+
+#: ustrings.rsfieldimgwidth
+msgid "Width"
+msgstr "宽度"
+
+#: ustrings.rsfieldimgheight
+msgid "Height"
+msgstr "高度"
+
+#: ustrings.rsfieldimgpixels
+msgid "Pixel count"
+msgstr "像素数"
+
+#: ustrings.rsfieldimgorientation
+msgid "Orientation"
+msgstr "方向"
+
+#: ustrings.rsfieldimgbpp
+msgid "Bits per pixel"
+msgstr "每像素位数"
+
+#: ustrings.rsfieldimgratio
+msgid "Aspect ratio"
+msgstr "宽高比"
+
+#: ustrings.rsfieldimgdpi
+msgid "DPI"
+msgstr "DPI"
+
+#: ustrings.rsfieldphotoshutterspeed
+msgid "Shutter speed"
+msgstr "快门速度"
+
+#: ustrings.rsfieldphotofnumber
+msgid "F-number"
+msgstr "光圈值"
+
+#: ustrings.rsfieldphotofocallength35mm
+msgid "Focal length (35mm equiv.)"
+msgstr "等效焦距（35 毫米）"
+
+#: ustrings.rsfieldphotoiso
+msgid "ISO sensitivity"
+msgstr "ISO 感光度"
+
+#: ustrings.rsfieldphotoflash
+msgid "Flash"
+msgstr "闪光灯"
+
+#: ustrings.rsfieldphotodatetimeorig
+msgid "Date/time original"
+msgstr "原始拍摄时间"
+
+#: ustrings.rsfieldphotocamera
+msgid "Camera"
+msgstr "相机"
+
+#: ustrings.rsfieldphotogps
+msgid "GPS location"
+msgstr "GPS 位置"
+
+#: ustrings.rsfieldphotohasthumbnail
+msgid "Has thumbnail"
+msgstr "有缩略图"
+
+#: ustrings.rsfieldimgparameters
+msgid "Parameters"
+msgstr "参数"
+
+#: ustrings.rsfieldphotomanufacturer
+msgid "Writing hardware"
+msgstr "写入设备"
+
+#: ustrings.rsbtnsearchdupes
+msgid "Find duplicates"
+msgstr "查找重复文件"
+
+#: ustrings.rslbldupesfilter
+msgid "Filter:"
+msgstr "筛选："
+
+#: ustrings.rslbldupeshint
+msgid "Finds files with identical hash (requires hash key strategy)."
+msgstr "查找哈希值相同的文件（需要使用哈希键策略）。"
+
+#: ustrings.rscolpath
+msgid "Path"
+msgstr "路径"
+
+#: ustrings.rscolfiledate
+msgid "File date"
+msgstr "文件日期"
+
+#: ustrings.rscolsize
+msgid "Size"
+msgstr "大小"
+
+#: ustrings.rscolduration
+msgid "Duration"
+msgstr "时长"
+
+#: ustrings.rscolformat
+msgid "Format"
+msgstr "格式"
+
+#: ustrings.rscolwidth
+msgid "Width"
+msgstr "宽度"
+
+#: ustrings.rscolheight
+msgid "Height"
+msgstr "高度"
+
+#: ustrings.rscolbitrate
+msgid "Bitrate"
+msgstr "比特率"
+
+#: ustrings.rscolscore
+msgid "Score"
+msgstr "得分"
+
+#: ustrings.rsbtnselectnewer
+msgid "Select newer"
+msgstr "选择较新的文件"
+
+#: ustrings.rsbtnunselectall
+msgid "Unselect all"
+msgstr "取消全选"
+
+#: ustrings.rsbtndeleteselected
+msgid "Delete selected"
+msgstr "删除选中项"
+
+#: ustrings.rsdupegroup
+msgid "Group %d"
+msgstr "第 %d 组"
+
+#: ustrings.rsmenuopenfolder
+msgid "Open containing folder"
+msgstr "打开所在文件夹"
+
+#: ustrings.rsmenudeletefile
+msgid "Delete file…"
+msgstr "删除文件…"
+
+#: ustrings.rsmenurescanfolder
+msgid "Rescan this folder only"
+msgstr "仅重新扫描此文件夹"
+
+#: ustrings.rsmenubuildfpfolder
+msgid "Build fingerprints for this folder only"
+msgstr "仅为此文件夹生成指纹"
+
+#: ustrings.rsbtnbuildfingerprints
+msgid "Build fingerprints"
+msgstr "生成指纹"
+
+#: ustrings.rsbtnfindsimilars
+msgid "Find similars"
+msgstr "查找相似文件"
+
+#: ustrings.rsbtncompactsimdb
+msgid "Compact sim.db"
+msgstr "压缩 sim.db"
+
+#: ustrings.rslblsimilarshint
+msgid "Finds visually similar files using perceptual hash + SSIM."
+msgstr "使用感知哈希和 SSIM 查找视觉相似的文件。"
+
+#: ustrings.rslblsimdbinfo
+msgid "similar.db: %d files with fingerprints"
+msgstr "similar.db：%d 个文件已生成指纹"
+
+#: ustrings.rsdlgnosimilars
+msgid "No similar files found."
+msgstr "未找到相似文件。"
+
+#: ustrings.rsdlgsimilarsfound
+msgid "%d similar pair(s) found."
+msgstr "找到 %d 对相似文件。"
+
+#: ustrings.rssimilargroup
+msgid "Pair %d — Score: %.1f%%"
+msgstr "第 %d 对 — 相似度：%.1f%%"
+
+#: ustrings.rsstatusfpdone
+msgid "Fingerprints built: %d files processed."
+msgstr "指纹生成完毕：已处理 %d 个文件。"
+
+#: ustrings.rsstatusfpprogress
+msgid "Fingerprints: %d / %d"
+msgstr "指纹进度：%d / %d"
+
+#: ustrings.rsstatussimsearching
+msgid "Comparing fingerprints…"
+msgstr "正在比较指纹…"
+
+#: ustrings.rsstatussimdone
+msgid "Similarity search done: %d pair(s) found."
+msgstr "相似度搜索完成：找到 %d 对文件。"
+
+#: ustrings.rsstatussimdbcompacted
+msgid "similar.db compacted."
+msgstr "similar.db 已压缩。"
+
+#: ustrings.rslblthumbmode
+msgid "Thumb mode:"
+msgstr "缩略图模式："
+
+#: ustrings.rslblthreshold
+msgid "Threshold (bits):"
+msgstr "阈值（位）："
+
+#: ustrings.rslblssimthreshold
+msgid "SSIM threshold:"
+msgstr "SSIM 阈值："
+
+#: ustrings.rslblssimmode
+msgid "Mode:"
+msgstr "模式："
+
+#: ustrings.rsssimmodephash
+msgid "pHash only"
+msgstr "仅 pHash"
+
+#: ustrings.rsssimmodessim
+msgid "SSIM only"
+msgstr "仅 SSIM"
+
+#: ustrings.rsssimmodeboth
+msgid "both"
+msgstr "两者"
+
+#: ustrings.rslblgraysize
+msgid "Gray size:"
+msgstr "灰度图尺寸："
+
+#: ustrings.rschkforcerebuild
+msgid "Force rebuild"
+msgstr "强制重建"
+
+#: ustrings.rschksimenabled
+msgid "Enable similarity search (Similars tab)"
+msgstr "启用相似文件搜索"
+
+#: ustrings.rslblsimmedia
+msgid "Media:"
+msgstr "媒体："
+
+#: ustrings.rssimmediavideo
+msgid "video only"
+msgstr "仅视频"
+
+#: ustrings.rssimmediaimage
+msgid "image only"
+msgstr "仅图像"
+
+#: ustrings.rssimmediaboth
+msgid "video + image"
+msgstr "视频和图像"
+
+#: ustrings.rsdbnotavailable
+msgid "Database not available."
+msgstr "数据库不可用。"
+
+#: ustrings.rsstatsheader
+msgid "=== VideoWDX Cache Statistics ==="
+msgstr "=== VideoWDX 缓存统计 ==="
+
+#: ustrings.rsstatstotalentries
+msgid "Total entries:      %d"
+msgstr "记录总数：%d"
+
+#: ustrings.rsstatsvideocount
+msgid "Video files:        %d"
+msgstr "视频文件：%d"
+
+#: ustrings.rsstatsaudiocount
+msgid "Audio files:        %d"
+msgstr "音频文件：%d"
+
+#: ustrings.rsstatsimagecount
+msgid "Image files:        %d"
+msgstr "图像文件：%d"
+
+#: ustrings.rsstatsdbsize
+msgid "DB size:            %s"
+msgstr "数据库大小：%s"
+
+#: ustrings.rsstatsoldestscan
+msgid "Oldest scan:        %s"
+msgstr "最早扫描：%s"
+
+#: ustrings.rsstatsnewestscan
+msgid "Newest scan:        %s"
+msgstr "最近扫描：%s"
+
+#: ustrings.rsstatshashdupes
+msgid "Hash duplicates:    %d"
+msgstr "哈希重复项：%d"
+
+#: ustrings.rsstatscontainers
+msgid "--- Containers (Top 15) ---"
+msgstr "--- 容器（前 15 项） ---"
+
+#: ustrings.rsstatsvideocodecs
+msgid "--- Video codecs (Top 15) ---"
+msgstr "--- 视频编码（前 15 项） ---"
+
+#: ustrings.rsstatsaudiocodecs
+msgid "--- Audio codecs (Top 15) ---"
+msgstr "--- 音频编码（前 15 项） ---"
+
+#: ustrings.rsstatsaudiolangs
+msgid "--- Audio languages (Top 15) ---"
+msgstr "--- 音频语言（前 15 项） ---"
+
+#: ustrings.rsstatsaudiolongest
+msgid "--- Longest audio files (Top 10) ---"
+msgstr "--- 最长音频（前 10 项） ---"
+
+#: ustrings.rsstatstoplongest
+msgid "--- Longest files (Top 10) ---"
+msgstr "--- 最长文件（前 10 项） ---"
+
+#: ustrings.rsstatstopshortest
+msgid "--- Shortest files (Top 10) ---"
+msgstr "--- 最短文件（前 10 项） ---"
+
+#: ustrings.rsstatstoplargest
+msgid "--- Largest files (Top 10) ---"
+msgstr "--- 最大文件（前 10 项） ---"
+
+#: ustrings.rsstatsimgorient
+msgid "--- Orientations ---"
+msgstr "--- 图像方向 ---"
+
+#: ustrings.rsstatsimgbpp
+msgid "--- Bits per channel ---"
+msgstr "--- 每通道位数 ---"
+
+#: ustrings.rsstatsimgformats
+msgid "--- Formats (Top 15) ---"
+msgstr "--- 图像格式（前 15 项） ---"
+
+#: ustrings.rsstatsimglargest
+msgid "--- Largest images (Top 10) ---"
+msgstr "--- 最大图像（前 10 项） ---"
+
+#: ustrings.rsstatusrefreshed
+msgid "Statistics updated."
+msgstr "统计信息已更新。"
+
+#: ustrings.rsstatuscleaning
+msgid "Running cleanup…"
+msgstr "正在清理…"
+
+#: ustrings.rsstatuscleaned
+msgid "Cleanup: %d orphaned entries deleted."
+msgstr "清理完成：已删除 %d 条失效记录。"
+
+#: ustrings.rsstatuscompacting
+msgid "Compacting database…"
+msgstr "正在压缩数据库…"
+
+#: ustrings.rsstatuscompacted
+msgid "Database compacted."
+msgstr "数据库已压缩。"
+
+#: ustrings.rsstatuscleared
+msgid "Database cleared."
+msgstr "数据库已清空。"
+
+#: ustrings.rsstatussaved
+msgid "Saved — changes take effect after TC restart."
+msgstr "已保存，重启 Total Commander 后生效。"
+
+#: ustrings.rsstatusabort
+msgid "Abort requested…"
+msgstr "正在取消…"
+
+#: ustrings.rsstatusrescandone
+msgid "Rescan complete: %d files processed."
+msgstr "重新扫描完成：已处理 %d 个文件。"
+
+#: ustrings.rsstatusdiradded
+msgid "Directory added: "
+msgstr "已添加文件夹： "
+
+#: ustrings.rsstatusdeleted
+msgid "%d file(s) deleted."
+msgstr "已删除 %d 个文件。"
+
+#: ustrings.rsstatusdeletederr
+msgid "%d deleted, %d errors (file in use?)."
+msgstr "已删除 %d 个文件，%d 个出错（文件可能正在使用）。"
+
+#: ustrings.rsstatusprogress
+msgid "%d / %d processed"
+msgstr "已处理 %d / %d"
+
+#: ustrings.rsdlgcleanupconfirm
+msgid "All entries whose file no longer exists will be deleted.\r\nThis may take a while for large databases. Continue?"
+msgstr "将删除对应文件已不存在的所有条目。\r\n大型数据库可能需要较长时间。是否继续？"
+
+#: ustrings.rsdlgcleanupresult
+msgid "%d orphaned entries deleted."
+msgstr "已删除 %d 条失效记录。"
+
+#: ustrings.rsdlgclearconfirm
+msgid "WARNING: All cache entries will be deleted!\r\nTotal Commander should be closed.\r\nReally continue?"
+msgstr "警告：将删除所有缓存条目！\r\n请先关闭 Total Commander。\r\n确定继续？"
+
+#: ustrings.rsdlgclearsuccess
+msgid "Database successfully cleared."
+msgstr "数据库已成功清空。"
+
+#: ustrings.rsdlgdeleteconfirm
+msgid "Permanently delete %d file(s)?"
+msgstr "要永久删除 %d 个文件吗？"
+
+#: ustrings.rsdlgnofiles
+msgid "No files selected."
+msgstr "未选择文件。"
+
+#: ustrings.rsdlgnodupes
+msgid "No duplicates found."
+msgstr "未找到重复文件。"
+
+#: ustrings.rsdlgdupesfound
+msgid "%d duplicate group(s), %d files — redundant: %s"
+msgstr "找到 %d 组重复文件，共 %d 个文件，多占用空间：%s"
+
+#: ustrings.rsdlgsavesuccess
+msgid "Settings saved.\r\nPlugin changes (fields, backend, strategy) take effect\r\nafter restarting Total Commander.\r\nLanguage changes take effect after restarting this tool."
+msgstr "设置已保存。\r\n插件设置（字段、后端、键策略）将在重启 Total Commander 后生效。\r\n重启此工具后应用新语言。"
+
+#: ustrings.rsdlgnoini
+msgid "No VideoWDX.ini found.\r\nCreate new INI at:\r\n%s?"
+msgstr "找不到 VideoWDX.ini。\r\n是否在以下位置创建配置文件？\r\n%s"
+
+#: ustrings.rsdlgselectbackend
+msgid "Select MediaInfo.dll / ffprobe.exe"
+msgstr "选择 MediaInfo.dll 或 ffprobe.exe"
+
+#: ustrings.rsdlgselectffmpeg
+msgid "Select ffmpeg.exe"
+msgstr "选择 ffmpeg.exe"
+
+#: ustrings.rsdlgfilterffmpeg
+msgid "Executable|*.exe|All files|*.*"
+msgstr "可执行文件|*.exe|所有文件|*.*"
+
+#: ustrings.rsdlgfilterbackend
+msgid "DLL/EXE|*.dll;*.exe|All files|*.*"
+msgstr "DLL/EXE|*.dll;*.exe|所有文件|*.*"
+
+#: ustrings.rsdlgselectdb
+msgid "Select database path"
+msgstr "选择数据库路径"
+
+#: ustrings.rsdlgfilterdb
+msgid "SQLite Database|*.db|All files|*.*"
+msgstr "SQLite 数据库|*.db|所有文件|*.*"
+
+#: ustrings.rsdlgselectdir
+msgid "Select video directory"
+msgstr "选择视频文件夹"
+
+#: ustrings.rsunknown
+msgid "unknown"
+msgstr "未知"
+
+#: ustrings.rsagosec
+msgid "%d sec. ago"
+msgstr "%d 秒前"
+
+#: ustrings.rsagomin
+msgid "%d min. ago"
+msgstr "%d 分钟前"
+
+#: ustrings.rsagohrs
+msgid "%d hrs. ago"
+msgstr "%d 小时前"
+
+#: ustrings.rsagodays
+msgid "%d days ago"
+msgstr "%d 天前"
